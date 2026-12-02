@@ -1,3 +1,5 @@
+![tests](https://github.com/rawatrishabh2849-alt/weather-data-pipeline/actions/workflows/tests.yml/badge.svg)
+
 # Weather Data Pipeline (India)
 
 An ETL pipeline that pulls hourly weather data for five Indian cities from the
