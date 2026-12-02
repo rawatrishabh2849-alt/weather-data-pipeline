@@ -226,3 +226,4 @@ __marimo__/
 data/*.json
 data/*.db
 data/*.csv
+pipeline.log
